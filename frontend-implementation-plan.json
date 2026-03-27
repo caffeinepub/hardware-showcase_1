@@ -1,0 +1,137 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Hardware Showcase Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create homepage with hero section introducing furniture hardware business",
+      "acceptanceCriteria": [
+        "Hero section displays business introduction clearly",
+        "Design is professional and appropriate for hardware industry",
+        "Layout is responsive across desktop, tablet, and mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create Hero component with business introduction, professional typography, and the generated hero background image from frontend/public/assets/generated/hero-bg.dim_1920x800.png. Include responsive layout with business tagline and call-to-action."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Hero component at the top of the homepage, ensuring it displays prominently when users first visit the site."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Display product showcase with furniture fitting and architectural hardware products",
+      "acceptanceCriteria": [
+        "Products are displayed in a grid or card layout",
+        "Each product shows an image, name, and description",
+        "Product information matches the content from the brochure",
+        "Section is visually appealing and easy to browse"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/data/products.ts",
+          "operation": "create",
+          "description": "Create products data file containing an array of product objects with name, description, and image properties. Extract this information from the provided product brochure to ensure accuracy."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create ProductCard component to display individual product information including image, name, and description. Use shadcn/ui Card component for consistent styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ProductShowcase.tsx",
+          "operation": "create",
+          "description": "Create ProductShowcase component that imports products data and renders a responsive grid of ProductCard components. Implement mobile-first responsive design with appropriate breakpoints."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ProductShowcase component below the Hero section on the homepage."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Implement inquiry form with contact information display",
+      "acceptanceCriteria": [
+        "Form includes fields for name, email, phone, and message",
+        "Contact number 9081025155 is displayed prominently near the form",
+        "Form submissions are stored in the backend",
+        "Form validates required fields before submission",
+        "Success message appears after successful submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/InquiryForm.tsx",
+          "operation": "create",
+          "description": "Create InquiryForm component with fields for name, email, phone, and message. Display contact number 9081025155 prominently above or beside the form. Implement form validation using React Hook Form and call backend submitInquiry method on submission. Show success message after successful submission and handle errors appropriately. Use shadcn/ui Form, Input, Textarea, and Button components. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the InquiryForm component below the ProductShowcase section on the homepage, creating a complete inquiry flow for visitors."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create admin section to view submitted inquiries",
+      "acceptanceCriteria": [
+        "Admin page displays all inquiries in a table or list format",
+        "Each inquiry shows all submitted information",
+        "Inquiries are sorted by most recent first",
+        "Layout is clean and easy to read"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AdminPage.tsx",
+          "operation": "create",
+          "description": "Create AdminPage component that calls backend getAllInquiries method and displays results in a table format showing name, email, phone, message, and timestamp. Sort inquiries by timestamp (most recent first). Use shadcn/ui Table component for clean presentation. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Set up React Router and create route for /admin that renders the AdminPage component. Include navigation link in the app header or footer to access the admin section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Design professional visual theme for hardware business",
+      "acceptanceCriteria": [
+        "Visual theme is consistent across all pages",
+        "Color palette is professional and suitable for hardware industry",
+        "Typography is clean and readable",
+        "Design feels cohesive and intentional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define a professional color palette avoiding blue and purple (use neutrals, warm grays, metallics, or earth tones suitable for hardware industry). Update CSS custom properties for primary, secondary, accent colors, and semantic colors. Ensure typography uses clean, readable fonts appropriate for professional business presentation."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme to extend the color palette defined in index.css. Add custom color values, spacing adjustments, and typography settings that align with the professional hardware business aesthetic."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create Layout component that wraps the application content with a consistent header (including logo from frontend/public/assets/generated/logo.dim_200x200.png and navigation) and footer. Apply cohesive spacing, backgrounds, and structural consistency across all pages."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all page content with the Layout component to ensure consistent visual theme, header, and footer across the entire application."
+        }
+      ]
+    }
+  ]
+}

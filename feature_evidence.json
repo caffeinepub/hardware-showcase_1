@@ -1,0 +1,104 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-homepage-with-a-hero-section-introducing-the-business-as-a-dealer-of-furniture-fitting-and-architectural-hardware-with-a-professional-and-clean-design",
+      "featureTitle": "Create a homepage with a hero section introducing the business as a dealer of furniture fitting and architectural hardware, with a professional and clean design",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Hero.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-product-showcase-section-that-displays-furniture-fitting-and-architectural-hardware-products-with-images-names-and-descriptions-from-the-provided-product-brochure",
+      "featureTitle": "Create a product showcase section that displays furniture fitting and architectural hardware products with images, names, and descriptions from the provided product brochure",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/components/ProductShowcase.tsx",
+        "frontend/src/data/products.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-an-inquiry-form-that-collects-visitor-name-email-phone-number-and-message-and-displays-the-contact-number-9081025155-prominently-for-direct-inquiries",
+      "featureTitle": "Implement an inquiry form that collects visitor name, email, phone number, and message, and displays the contact number 9081025155 prominently for direct inquiries",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/InquiryForm.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-admin-section-to-view-all-submitted-inquiries-with-name-contact-details-message-and-submission-time",
+      "featureTitle": "Create an admin section to view all submitted inquiries with name, contact details, message, and submission time",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AdminPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-creative-professional-visual-theme-with-a-cohesive-color-palette-typography-and-layout-style-appropriate-for-a-furniture-hardware-business-avoiding-blue-and-purple-unless-already-present-in-branding-materials",
+      "featureTitle": "Design a creative, professional visual theme with a cohesive color palette, typography, and layout style appropriate for a furniture hardware business, avoiding blue and purple unless already present in branding materials",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

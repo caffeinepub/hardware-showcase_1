@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        /* Warm metallic palette for hardware business */
+        --background: 0.98 0.005 60;
+        --foreground: 0.25 0.015 40;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.015 40;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.015 40;
+        /* Bronze/copper primary */
+        --primary: 0.45 0.12 35;
+        --primary-foreground: 0.98 0.005 60;
+        /* Warm gray secondary */
+        --secondary: 0.88 0.01 50;
+        --secondary-foreground: 0.25 0.015 40;
+        --muted: 0.92 0.008 55;
+        --muted-foreground: 0.50 0.012 45;
+        /* Steel blue accent */
+        --accent: 0.55 0.08 240;
+        --accent-foreground: 0.98 0.005 60;
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.98 0.005 60;
+        --border: 0.88 0.01 50;
+        --input: 0.88 0.01 50;
+        --ring: 0.45 0.12 35;
+        --chart-1: 0.45 0.12 35;
+        --chart-2: 0.55 0.08 240;
+        --chart-3: 0.65 0.15 120;
+        --chart-4: 0.50 0.18 15;
+        --chart-5: 0.60 0.10 280;
+    }
+
+    .dark {
+        --background: 0.18 0.015 40;
+        --foreground: 0.95 0.005 60;
+        --card: 0.22 0.018 38;
+        --card-foreground: 0.95 0.005 60;
+        --popover: 0.20 0.016 39;
+        --popover-foreground: 0.95 0.005 60;
+        /* Brighter bronze for dark mode */
+        --primary: 0.65 0.15 35;
+        --primary-foreground: 0.18 0.015 40;
+        --secondary: 0.30 0.020 42;
+        --secondary-foreground: 0.95 0.005 60;
+        --muted: 0.28 0.018 41;
+        --muted-foreground: 0.70 0.010 55;
+        --accent: 0.65 0.10 240;
+        --accent-foreground: 0.95 0.005 60;
+        --destructive: 0.60 0.24 25;
+        --destructive-foreground: 0.95 0.005 60;
+        --border: 0.30 0.020 42;
+        --input: 0.30 0.020 42;
+        --ring: 0.65 0.15 35;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+

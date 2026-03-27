@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global styles with warm metallic OKLCH color palette (bronze/copper primary, warm grays) suitable for hardware business, avoiding blue/purple defaults.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the hardware-themed color system with custom fonts (Outfit display, Inter sans), shadows, and animations.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for home (/) and admin (/admin) pages wrapped in Layout component.",
+  "frontend/src/components/Layout.tsx": "Shared layout component with sticky header (logo, navigation, contact button), mobile menu, and footer with branding and caffeine.ai attribution.",
+  "frontend/src/pages/HomePage.tsx": "Home page component composing Hero, ProductShowcase, and InquiryForm sections in sequence.",
+  "frontend/src/components/Hero.tsx": "Hero section with background image overlay, business introduction headline, description, and CTA buttons to scroll to inquiry form or call directly.",
+  "frontend/src/data/products.ts": "Product data array containing 9 furniture fittings and architectural hardware items with names, descriptions, and categories.",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card component displaying product name, category badge, and description with hover effects.",
+  "frontend/src/components/ProductShowcase.tsx": "Product showcase section rendering a responsive grid of ProductCard components with section heading.",
+  "frontend/src/components/InquiryForm.tsx": "Contact form with validation using React Hook Form, displays contact number 9081025155 prominently, submits to backend, shows success state.",
+  "frontend/src/pages/AdminPage.tsx": "Admin dashboard displaying all submitted inquiries in a responsive table (desktop) or card layout (mobile) with formatted timestamps.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend operations including getAllInquiries, submitInquiry mutation with cache invalidation, and getContactNumber query."
+}

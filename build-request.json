@@ -1,0 +1,145 @@
+{
+  "kind": "build_request",
+  "title": "Build furniture hardware dealer showcase and inquiry website",
+  "projectName": "Hardware Showcase",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a homepage with a hero section introducing the business as a dealer of furniture fitting and architectural hardware, with a professional and clean design",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays business introduction clearly",
+        "Design is professional and appropriate for hardware industry",
+        "Layout is responsive across desktop, tablet, and mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a product showcase section that displays furniture fitting and architectural hardware products with images, names, and descriptions from the provided product brochure",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "I attached my product brochure"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products are displayed in a grid or card layout",
+        "Each product shows an image, name, and description",
+        "Product information matches the content from the brochure",
+        "Section is visually appealing and easy to browse"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement an inquiry form that collects visitor name, email, phone number, and message, and displays the contact number 9081025155 prominently for direct inquiries",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "for inquiries add my number 9081025155"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes fields for name, email, phone, and message",
+        "Contact number 9081025155 is displayed prominently near the form",
+        "Form submissions are stored in the backend",
+        "Form validates required fields before submission",
+        "Success message appears after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a backend data model to store inquiry submissions with fields for name, email, phone number, message, and timestamp",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Motoko type definition includes all required fields",
+        "Submissions are persisted in stable storage",
+        "Each submission has a unique identifier",
+        "Timestamp is automatically captured on submission"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement backend methods to submit new inquiries and retrieve all inquiries for the business owner to review",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "submitInquiry method accepts and stores inquiry data",
+        "getInquiries method returns all submitted inquiries",
+        "Methods handle errors appropriately",
+        "Data persistence works across canister upgrades"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create an admin section to view all submitted inquiries with name, contact details, message, and submission time",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin page displays all inquiries in a table or list format",
+        "Each inquiry shows all submitted information",
+        "Inquiries are sorted by most recent first",
+        "Layout is clean and easy to read"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Design a creative, professional visual theme with a cohesive color palette, typography, and layout style appropriate for a furniture hardware business, avoiding blue and purple unless already present in branding materials",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual theme is consistent across all pages",
+        "Color palette is professional and suitable for hardware industry",
+        "Typography is clean and readable",
+        "Design feels cohesive and intentional"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only the Motoko backend and React frontend with TypeScript",
+    "Display contact number 9081025155 exactly as provided",
+    "Product information must be derived from the attached brochure"
+  ],
+  "nonGoals": [
+    "E-commerce functionality or shopping cart",
+    "Payment processing",
+    "Real-time chat support",
+    "Multi-language support",
+    "User authentication for visitors (admin access only)"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional hero background image showing modern architectural hardware or furniture fittings in a clean, industrial setting (hero-bg.dim_1920x800.png)",
+      "Logo or icon representing furniture hardware and architectural fittings (logo.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

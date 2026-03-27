@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website for furniture fitting and architectural hardware dealer to showcase products and collect inquiries with contact number 9081025155",
+  "architectural_notes": [
+    "Website type: Business showcase and inquiry site",
+    "Target audience: B2B customers looking for furniture fittings and architectural hardware",
+    "Content source: Product brochure (attached by user)"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional hero background image showing modern architectural hardware or furniture fittings in a clean, industrial setting (hero-bg.dim_1920x800.png)\n- Logo or icon representing furniture hardware and architectural fittings (logo.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-with-a-hero-section-introducing-the-business-as-a-dealer-of-furniture-fitting-and-architectural-hardware-with-a-professional-and-clean-design",
+      "title": "Create a homepage with a hero section introducing the business as a dealer of furniture fitting and architectural hardware, with a professional and clean design",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-product-showcase-section-that-displays-furniture-fitting-and-architectural-hardware-products-with-images-names-and-descriptions-from-the-provided-product-brochure",
+      "title": "Create a product showcase section that displays furniture fitting and architectural hardware products with images, names, and descriptions from the provided product brochure",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-inquiry-form-that-collects-visitor-name-email-phone-number-and-message-and-displays-the-contact-number-9081025155-prominently-for-direct-inquiries",
+      "title": "Implement an inquiry form that collects visitor name, email, phone number, and message, and displays the contact number 9081025155 prominently for direct inquiries",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-section-to-view-all-submitted-inquiries-with-name-contact-details-message-and-submission-time",
+      "title": "Create an admin section to view all submitted inquiries with name, contact details, message, and submission time",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-creative-professional-visual-theme-with-a-cohesive-color-palette-typography-and-layout-style-appropriate-for-a-furniture-hardware-business-avoiding-blue-and-purple-unless-already-present-in-branding-materials",
+      "title": "Design a creative, professional visual theme with a cohesive color palette, typography, and layout style appropriate for a furniture hardware business, avoiding blue and purple unless already present in branding materials",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Product showcase section displaying furniture fitting and architectural hardware from brochure",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Inquiry form with contact number 9081025155",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a backend data model to store inquiry submissions with fields for name, email, phone number, message, and timestamp",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Implement backend methods to submit new inquiries and retrieve all inquiries for the business owner to review",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Hardware Showcase",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
